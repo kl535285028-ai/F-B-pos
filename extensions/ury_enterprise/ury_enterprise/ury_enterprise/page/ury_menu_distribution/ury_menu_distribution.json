@@ -1,0 +1,14 @@
+{
+ "doctype": "Page",
+ "module": "URY Enterprise",
+ "name": "ury-menu-distribution",
+ "page_name": "ury-menu-distribution",
+ "roles": [
+  {"role": "System Manager"},
+  {"role": "URY Manager"},
+  {"role": "URY Admin"}
+ ],
+ "standard": "Yes",
+ "system_page": 0,
+ "title": "URY Menu Distribution"
+}
